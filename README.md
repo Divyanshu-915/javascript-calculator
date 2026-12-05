@@ -21,7 +21,7 @@ A simple and responsive calculator built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-https://abhishek-071.github.io/javascript-calculator/
+https://divyanshu-915.github.io/javascript-calculator/
 
 ## Author
 
